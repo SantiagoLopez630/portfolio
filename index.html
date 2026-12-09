@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Santiago López | The Amazing Developer</title>
+    <title>Santiago López | Full Stack Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Barlow+Condensed:wght@500;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
@@ -12,176 +12,385 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <div class="page-wipe" data-page-wipe aria-hidden="true"></div>
+    <div class="cortina-transicion" data-cortina-pagina aria-hidden="true"></div>
 
-    <nav class="navbar navbar-expand-md fixed-top site-nav">
+    <!-- BARRA DE NAVEGACIÓN -->
+    <nav class="navbar navbar-expand-lg fixed-top barra-navegacion">
         <div class="container-xl">
-            <a class="navbar-brand" href="#top" data-go="home" data-anchor="top" aria-label="Inicio">
-                <span class="brand-mark">SL</span>
+            <a class="navbar-brand marca-firma" href="#inicio" data-ir="inicio" aria-label="Home">
+                <span class="corchete">&lt;</span>
+                <span class="texto-firma">Santiago López</span>
+                <span class="corchete">/&gt;</span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse justify-content-end" id="menu">
-                <ul class="navbar-nav align-items-md-center gap-md-4 pt-3 pt-md-0">
-                    <li class="nav-item"><a class="nav-link" href="#origin" data-go="home" data-anchor="origin">Origin</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#missions" data-go="home" data-anchor="missions">Missions</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#powers" data-go="home" data-anchor="powers">Powers</a></li>
-                    <li class="nav-item"><a class="btn btn-comic btn-yellow" href="#contact" data-go="home" data-anchor="contact">Signal me!</a></li>
+            <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+                <ul class="navbar-nav align-items-lg-center gap-lg-4 pt-3 pt-lg-0">
+                    <li class="nav-item"><a class="nav-link esta-activo" href="#inicio" data-ir="inicio">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#educacion" data-ir="educacion">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experiencia" data-ir="experiencia">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proyectos" data-ir="proyectos">Projects</a></li>
+                    <li class="nav-item"><a class="btn btn-comic btn-amarillo" href="#contacto" data-ir="contacto">Contact Me</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
     <main>
-        <div data-view="home">
-            <section id="top" class="hero halftone">
-                <div class="container-xl hero-grid">
-                    <div class="hero-copy">
-                        <span class="tag-sticker">Issue #1</span>
-                        <h1 class="hero-title">
-                            <span class="line">The amazing</span>
-                            <span class="line outlined">Developer</span>
+        <!-- =========================================================
+             VISTA 1: HOME (Hero + What I Do? + Hero Stats)
+        ========================================================== -->
+        <div data-vista="inicio">
+            <section class="portada semitono">
+                <div class="container-xl portada-cuadricula">
+                    <div class="portada-contenido">
+                        <span class="etiqueta-sticker">Issue #01 · Colombia</span>
+                        <h1 class="portada-titulo">
+                            <span class="linea">Santiago López</span>
+                            <span class="linea delineado">Full Stack</span>
                         </h1>
-                        <p class="hero-lead">Front-end developer who turns Figma panels into fast, responsive interfaces with a little extra spider sense.</p>
-                        <div class="name-card">
-                            <span class="name-card__tag">Hero ID</span>
-                            <div>
-                                <strong>Santiago Lopez</strong>
-                                <small>Frontend · Design · Problem solver</small>
-                            </div>
+                        <p class="alias-desarrollador">( Full Stack Developer · Software Engineer )</p>
+                        <p class="portada-descripcion">
+                            Full Stack Developer and Software Engineering student with hands-on experience building scalable web applications, RESTful APIs, and user-centered digital products using Java, Spring Boot, Node.js, NestJS, React, TypeScript, and Python.
+                        </p>
+
+                        <ul class="redes-hero">
+                            <li><a href="https://github.com/SantiagoLopez630" target="_blank" rel="noopener" aria-label="GitHub" style="--fondo-red:#141414; --color-red:#fff;"><i class="devicon-github-original"></i></a></li>
+                            <li><a href="https://www.linkedin.com/in/santiago-steven-lopez-sanabria-software-developer" target="_blank" rel="noopener" aria-label="LinkedIn" style="--fondo-red:#0a66c2; --color-red:#fff;"><i class="devicon-linkedin-plain"></i></a></li>
+                            <li><a href="mailto:dev.santiagolopez@gmail.com" aria-label="Email" style="--fondo-red:#e3262e; --color-red:#fff;"><i class="devicon-google-plain"></i></a></li>
+                        </ul>
+
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+                            <a class="btn btn-comic btn-amarillo btn-lg" href="https://github.com/SantiagoLopez630" target="_blank" rel="noopener">★ Star Me On GitHub</a>
+                            <a class="btn btn-comic btn-papel btn-lg" href="#proyectos" data-ir="proyectos">View Projects</a>
                         </div>
                     </div>
 
-                    <div class="burst-wrap">
-                        <div class="burst-ring">
-                            <svg class="burst" viewBox="-100 -100 200 200" aria-hidden="true"><polygon data-burst></polygon></svg>
-                            <span class="burst-text">Code!</span>
+                    <div class="contenedor-estallido">
+                        <div class="anillo-estallido">
+                            <svg class="estallido" viewBox="-100 -100 200 200" aria-hidden="true"><polygon data-estallido></polygon></svg>
+                            <span class="texto-estallido">Code!</span>
                         </div>
                     </div>
 
-                    <div class="hero-figure">
-                        <div class="issue-box">
-                            <strong>Issue #1</strong>
-                            <span>Front-end edition</span>
+                    <div class="portada-figura">
+                        <div class="caja-edicion">
+                            <strong>Full Stack</strong>
+                            <span>Java · React · Node</span>
                         </div>
-                        <img class="hero-hero" src="assets/spiderman.png" alt="Ilustración de Spider-Man">
+                        <img class="portada-heroe" src="assets/spiderman.png" alt="Spider-Man Illustration">
                     </div>
                 </div>
             </section>
 
-            <section id="origin" class="section about halftone">
+            <!-- Sección "What I Do?" -->
+            <section class="seccion seccion-que-hago semitono">
                 <div class="container-xl">
-                    <h2 class="display-title" data-reveal="pop">Bitten by the code bug.</h2>
-                    <div class="row g-4 mt-2 align-items-stretch">
+                    <h2 class="titulo-pantalla text-center mb-5" data-revelar="pop">What I Do?</h2>
+
+                    <!-- Fila 1: Full Stack Development -->
+                    <div class="row g-5 align-items-center mb-5 pb-lg-4" data-revelar>
                         <div class="col-lg-5">
-                            <div class="panel photo-panel">
-                                <p class="bubble">"With great code comes great responsibility."</p>
-                                <img class="portrait" src="assets/santiago.jpg" alt="Retrato de Santiago López">
+                            <div class="panel panel-ilustracion semitono" style="--fondo-panel: var(--azul);">
+                                <span class="onomatopeya">FULL STACK!</span>
+                                <div class="diagrama-comic">
+                                    <div class="bloque-diagrama">FRONTEND · REACT / NEXT / ANGULAR / TS</div>
+                                    <div class="flecha-diagrama">⇅ REST APIs / MICROSERVICES ⇅</div>
+                                    <div class="bloque-diagrama bloque-diagrama--amarillo">BACKEND · JAVA / SPRING / NODE / NEST / PYTHON</div>
+                                    <div class="flecha-diagrama">⇅ JPA / SQL / NOSQL ⇅</div>
+                                    <div class="bloque-diagrama">DATA & CLOUD · POSTGRESQL / MYSQL / MONGO / FIREBASE</div>
+                                </div>
                             </div>
                         </div>
                         <div class="col-lg-7">
-                            <div class="panel story-panel">
-                                <div class="row g-4">
-                                    <div class="col-md-6">
-                                        <p><b>Like any hero,</b> my story started with a spark. A first line of HTML, a broken layout and the stubborn need to understand why.</p>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <p>Today I build clean, accessible interfaces, care about the details nobody notices and enjoy turning complex problems into simple products.</p>
-                                    </div>
+                            <div class="panel panel-detalle-rol">
+                                <h3 class="titulo-rol">Full Stack Development</h3>
+                                <ul class="fila-iconos-tech" aria-label="Full Stack Technologies">
+                                    <li title="Java"><i class="devicon-java-plain colored"></i></li>
+                                    <li title="Spring Boot"><i class="devicon-spring-original colored"></i></li>
+                                    <li title="Node.js"><i class="devicon-nodejs-plain colored"></i></li>
+                                    <li title="NestJS"><i class="devicon-nestjs-original colored"></i></li>
+                                    <li title="Python"><i class="devicon-python-plain colored"></i></li>
+                                    <li title="React"><i class="devicon-react-original colored"></i></li>
+                                    <li title="Next.js"><i class="devicon-nextjs-plain"></i></li>
+                                    <li title="Angular"><i class="devicon-angularjs-plain colored"></i></li>
+                                    <li title="TypeScript"><i class="devicon-typescript-plain colored"></i></li>
+                                    <li title="JavaScript"><i class="devicon-javascript-plain colored"></i></li>
+                                </ul>
+                                <ul class="lista-rayos">
+                                    <li>Building responsive, modular web frontends using React, Next.js, Angular, TypeScript, JavaScript (ES6+), HTML5, CSS3, and Tailwind CSS.</li>
+                                    <li>Developing MVC architectures, microservices, and RESTful APIs with Java, Spring Boot, Node.js, Express.js, NestJS, and Python.</li>
+                                    <li>Designing and managing relational and NoSQL databases with PostgreSQL, MySQL, MongoDB, plus Firebase and Oracle Cloud ERP workflows.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fila 2: UI/UX Design, Cloud & Agile -->
+                    <div class="row g-5 align-items-center" data-revelar>
+                        <div class="col-lg-5 order-lg-2">
+                            <div class="panel panel-ilustracion semitono" style="--fondo-panel: var(--rojo);">
+                                <span class="onomatopeya">UI & ADOBE!</span>
+                                <div class="diagrama-comic">
+                                    <div class="bloque-diagrama bloque-diagrama--amarillo">FIGMA & ADOBE CREATIVE</div>
+                                    <div class="flecha-diagrama">➔ USER RESEARCH & PROTOTYPING ➔</div>
+                                    <div class="bloque-diagrama">AGILE FRAMEWORK · SCRUM & JIRA</div>
+                                    <div class="flecha-diagrama">➔ DOCS & VERSION CONTROL ➔</div>
+                                    <div class="bloque-diagrama">GIT / GITHUB · CONFLUENCE · ORACLE CLOUD</div>
                                 </div>
-                                <dl class="row g-0 text-center stat-strip">
-                                    <div class="col-4"><dt><span data-count="2">0</span>+</dt><dd>Years of experience</dd></div>
-                                    <div class="col-4"><dt><span data-count="15">0</span>+</dt><dd>Projects shipped</dd></div>
-                                    <div class="col-4"><dt>∞</dt><dd>Curiosity</dd></div>
-                                </dl>
+                            </div>
+                        </div>
+                        <div class="col-lg-7 order-lg-1">
+                            <div class="panel panel-detalle-rol">
+                                <h3 class="titulo-rol">UI/UX Design, Cloud & Agile</h3>
+                                <ul class="fila-iconos-tech" aria-label="UI/UX, Design and Cloud Tools">
+                                    <li title="Figma"><i class="devicon-figma-plain colored"></i></li>
+                                    <li title="Adobe XD"><i class="devicon-xd-plain colored"></i></li>
+                                    <li title="Adobe Illustrator"><i class="devicon-illustrator-plain colored"></i></li>
+                                    <li title="Adobe Photoshop"><i class="devicon-photoshop-plain colored"></i></li>
+                                    <li title="PostgreSQL"><i class="devicon-postgresql-plain colored"></i></li>
+                                    <li title="MySQL"><i class="devicon-mysql-plain colored"></i></li>
+                                    <li title="MongoDB"><i class="devicon-mongodb-plain colored"></i></li>
+                                    <li title="Firebase"><i class="devicon-firebase-plain colored"></i></li>
+                                    <li title="GitHub"><i class="devicon-github-original"></i></li>
+                                    <li title="Oracle Cloud"><i class="devicon-oracle-original colored"></i></li>
+                                </ul>
+                                <ul class="lista-rayos">
+                                    <li>Conducting user research, user-centered design, and high-fidelity interactive prototyping in Figma and Adobe tools (Adobe XD, Illustrator, Photoshop).</li>
+                                    <li>Facilitating Scrum ceremonies, tracking critical milestones in Jira, writing technical documentation in Confluence, and auditing functional validation flows.</li>
+                                    <li>Supporting functional ERP implementation in Oracle Cloud and managing version control with Git and GitHub.</li>
+                                </ul>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <section id="missions" class="section missions halftone">
+            <!-- Sección Hero Stats -->
+            <section class="seccion seccion-estadisticas semitono">
                 <div class="container-xl">
+                    <span class="etiqueta-sticker mb-2">Power Analysis</span>
                     <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5">
-                        <h2 class="display-title" data-reveal="pop">Selected missions</h2>
-                        <p class="section-note">Every mission is a project. Open one to see the full story.</p>
+                        <h2 class="titulo-pantalla" data-revelar="pop">Hero Stats</h2>
+                        <p class="nota-seccion">Scanned, tested, and ready for the next full-stack challenge.</p>
                     </div>
-                    <div class="row g-4" data-projects></div>
-                </div>
-            </section>
-
-            <section id="powers" class="section stats halftone">
-                <div class="container-xl">
-                    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5">
-                        <h2 class="display-title" data-reveal="pop">Hero stats</h2>
-                        <p class="section-note">Skills and the gear I use to build what comes next.</p>
-                    </div>
-                    <div class="row g-4">
+                    <div class="row g-4 align-items-stretch">
                         <div class="col-lg-7">
-                            <div class="panel">
-                                <h3 class="panel-bar">Power levels</h3>
-                                <div class="power-list" data-powers></div>
+                            <div class="panel h-100">
+                                <h3 class="barra-panel">Power Levels</h3>
+                                <div class="lista-poderes" data-poderes></div>
                             </div>
                         </div>
                         <div class="col-lg-5">
-                            <div class="panel belt">
-                                <h3 class="belt-title">Utility belt</h3>
-                                <ul class="belt-grid" data-belt></ul>
+                            <div class="panel cinturon">
+                                <span class="badge-bam">BAM!</span>
+                                <h3 class="titulo-cinturon">Utility Belt</h3>
+                                <p class="subtitulo-cinturon">The tools behind the mask</p>
+                                <ul class="cuadricula-cinturon" data-cinturon></ul>
                             </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section id="contact" class="section contact halftone">
-                <div class="container-xl">
-                    <span class="to-be-continued">To be continued...</span>
-                    <div class="row g-5 align-items-center">
-                        <div class="col-lg-6">
-                            <h2 class="display-title outlined">Let's make the next issue legendary.</h2>
-                            <p class="contact-lead">Have a project, an idea or a job offer? Send the signal and I will answer within a day.</p>
-                            <a class="btn btn-comic btn-yellow btn-lg" href="mailto:hola@santiagolopez.dev">Write an email</a>
-                        </div>
-                        <div class="col-lg-6">
-                            <form class="panel contact-form" novalidate data-form>
-                                <div class="mb-3">
-                                    <label for="name" class="form-label">Your name</label>
-                                    <input id="name" name="name" type="text" class="form-control" required>
-                                    <div class="invalid-feedback">Tell me who is calling.</div>
-                                </div>
-                                <div class="mb-3">
-                                    <label for="email" class="form-label">Your email</label>
-                                    <input id="email" name="email" type="email" class="form-control" required>
-                                    <div class="invalid-feedback">Enter a valid email.</div>
-                                </div>
-                                <div class="mb-3">
-                                    <label for="message" class="form-label">Your message</label>
-                                    <textarea id="message" name="message" rows="4" class="form-control" required></textarea>
-                                    <div class="invalid-feedback">Write a short message.</div>
-                                </div>
-                                <button type="submit" class="btn btn-comic btn-yellow w-100">Send signal</button>
-                            </form>
                         </div>
                     </div>
                 </div>
             </section>
         </div>
 
-        <section class="project-view halftone" data-view="project" hidden></section>
+        <!-- =========================================================
+             VISTA 2: EDUCATION
+        ========================================================== -->
+        <div data-vista="educacion" hidden>
+            <section class="seccion cabecera-vista semitono" style="--fondo-cabecera: var(--azul);">
+                <div class="container-xl">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-5 text-center">
+                            <div class="panel panel-emblema">
+                                <span class="onomatopeya">KNOWLEDGE!</span>
+                                <img class="imagen-emblema" src="assets/educacion.png" alt="Graduate Comic Illustration">
+                                <p class="m-0 fw-bold text-uppercase">Engineering & Software</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-7">
+                            <div class="panel p-4 p-lg-5">
+                                <span class="etiqueta-sticker mb-2">Academic Background</span>
+                                <h1 class="titulo-pantalla">Education</h1>
+                                <p class="subtitulo-vista mt-2">Degrees, Bootcamps & Technical Certifications</p>
+                                <p class="mb-3">Academic background in Software Engineering, Web Application Development, UX/UI Design, Java Full Stack, and Python.</p>
+                                <ul class="fila-iconos-tech mb-0">
+                                    <li title="Java"><i class="devicon-java-plain colored"></i></li>
+                                    <li title="Spring Boot"><i class="devicon-spring-original colored"></i></li>
+                                    <li title="React"><i class="devicon-react-original colored"></i></li>
+                                    <li title="Node.js"><i class="devicon-nodejs-plain colored"></i></li>
+                                    <li title="Python"><i class="devicon-python-plain colored"></i></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="seccion seccion-titulos semitono">
+                <div class="container-xl">
+                    <h2 class="titulo-pantalla text-center mb-5">Degrees & Specialized Training</h2>
+                    <div class="lista-titulos" data-educacion></div>
+                </div>
+            </section>
+
+            <section class="seccion seccion-habilidades semitono">
+                <div class="container-xl">
+                    <h2 class="titulo-pantalla text-center mb-5">Tech Stack & Core Tools</h2>
+                    <div class="row g-4" data-herramientas></div>
+                </div>
+            </section>
+        </div>
+
+        <!-- =========================================================
+             VISTA 3: EXPERIENCE
+        ========================================================== -->
+        <div data-vista="experiencia" hidden>
+            <section class="seccion cabecera-vista semitono" style="--fondo-cabecera: var(--rojo);">
+                <div class="container-xl">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-5 text-center">
+                            <div class="panel panel-emblema">
+                                <span class="onomatopeya">ACTION!</span>
+                                <img class="imagen-emblema" src="assets/experiencia.png" alt="Professional With Briefcase Comic Illustration">
+                                <p class="m-0 fw-bold text-uppercase">Scrum · Full Stack · ERP</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-7">
+                            <div class="panel p-4 p-lg-5">
+                                <span class="etiqueta-sticker mb-2">Career Journey</span>
+                                <h1 class="titulo-pantalla">Experience</h1>
+                                <p class="subtitulo-vista mt-2">Work, Project Management & Featured Builds</p>
+                                <p class="mb-0">Hands-on experience supporting technology project management, coordinating Oracle Cloud ERP workflows under Scrum, and building Full Stack web & mobile applications.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="seccion seccion-linea-tiempo semitono">
+                <div class="container-xl">
+                    <div class="accordion acordeon-comic" id="acordeonExperiencia" data-experiencia></div>
+                </div>
+            </section>
+        </div>
+
+        <!-- =========================================================
+             VISTA 4: PROJECTS
+        ========================================================== -->
+        <div data-vista="proyectos" hidden>
+            <section class="seccion cabecera-vista semitono" style="--fondo-cabecera: var(--azul-marino);">
+                <div class="container-xl">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-5 text-center">
+                            <div class="panel panel-emblema">
+                                <span class="onomatopeya">MISSIONS!</span>
+                                <img class="imagen-emblema" src="assets/cohete.png" alt="Retro Comic Rocket Illustration">
+                                <p class="m-0 fw-bold text-uppercase">Real-World Architecture</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-7">
+                            <div class="panel p-4 p-lg-5">
+                                <span class="etiqueta-sticker mb-2">Technical Portfolio</span>
+                                <h1 class="titulo-pantalla">Projects</h1>
+                                <p class="subtitulo-vista mt-2">Full Stack Apps, Open Development & Live Demos</p>
+                                <p class="mb-0">Real repositories and deployed web builds covering Java/Spring Boot backends, Node.js APIs, React/Gatsby/HTML/JS frontends, and UI/UX prototypes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="seccion seccion-proyectos semitono">
+                <div class="container-xl">
+                    <div class="row g-4" data-proyectos></div>
+                    <div class="text-center mt-5">
+                        <a class="btn btn-comic btn-amarillo btn-lg" href="https://github.com/SantiagoLopez630" target="_blank" rel="noopener">More Projects on GitHub ↗</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- =========================================================
+             VISTA 5: CONTACT ME
+        ========================================================== -->
+        <div data-vista="contacto" hidden>
+            <section class="seccion seccion-contacto semitono">
+                <div class="container-xl">
+                    <span class="continuara">To be continued...</span>
+                    <div class="row g-5 align-items-center">
+                        <div class="col-lg-5 text-center">
+                            <div class="panel panel-foto">
+                                <p class="globo-texto">"With great code comes great responsibility."</p>
+                                <img class="retrato" src="assets/santiago.jpg" alt="Portrait of Santiago López">
+                            </div>
+                        </div>
+                        <div class="col-lg-7">
+                            <div class="panel p-4 p-lg-5">
+                                <span class="etiqueta-sticker mb-2">Bogotá D.C. / Colombia</span>
+                                <h1 class="titulo-pantalla">Contact Me</h1>
+                                <p class="mt-3 fw-bold">
+                                    Available for remote or hybrid Full Stack, Backend (Java / Node.js / NestJS), and Frontend (React / TypeScript) opportunities. Reach out and I will reply within 24 hours.
+                                </p>
+
+                                <ul class="redes-hero my-4">
+                                    <li><a href="https://github.com/SantiagoLopez630" target="_blank" rel="noopener" aria-label="GitHub" style="--fondo-red:#141414; --color-red:#fff;"><i class="devicon-github-original"></i></a></li>
+                                    <li><a href="https://www.linkedin.com/in/santiago-steven-lopez-sanabria-software-developer" target="_blank" rel="noopener" aria-label="LinkedIn" style="--fondo-red:#0a66c2; --color-red:#fff;"><i class="devicon-linkedin-plain"></i></a></li>
+                                    <li><a href="mailto:dev.santiagolopez@gmail.com" aria-label="Email" style="--fondo-red:#e3262e; --color-red:#fff;"><i class="devicon-google-plain"></i></a></li>
+                                </ul>
+
+                                <div class="d-flex flex-wrap gap-3 mb-4">
+                                    <a class="btn btn-comic btn-amarillo btn-lg" href="mailto:dev.santiagolopez@gmail.com">Write an Email</a>
+                                    <a class="btn btn-comic btn-papel btn-lg" href="https://www.linkedin.com/in/santiago-steven-lopez-sanabria-software-developer" target="_blank" rel="noopener">See My Resume / LinkedIn ↗</a>
+                                </div>
+
+                                <form class="formulario-contacto" novalidate data-formulario>
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label for="nombre" class="form-label">Your name</label>
+                                            <input id="nombre" name="nombre" type="text" class="form-control" placeholder="e.g. Peter Parker" required>
+                                            <div class="invalid-feedback">Tell me who is calling.</div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="correo" class="form-label">Your email</label>
+                                            <input id="correo" name="correo" type="email" class="form-control" placeholder="name@company.com" required>
+                                            <div class="invalid-feedback">Enter a valid email address.</div>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="mensaje" class="form-label">Your message</label>
+                                            <textarea id="mensaje" name="mensaje" rows="3" class="form-control" placeholder="Tell me about your project or opportunity..." required></textarea>
+                                            <div class="invalid-feedback">Write a short message.</div>
+                                        </div>
+                                        <div class="col-12">
+                                            <button type="submit" class="btn btn-comic btn-amarillo w-100">Send signal</button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- =========================================================
+             VISTA DETALLADA DE PROYECTO INDIVIDUAL
+        ========================================================== -->
+        <section class="vista-proyecto semitono" data-vista="proyecto" hidden></section>
     </main>
 
-    <footer class="site-footer">
-        <div class="container-xl footer-grid">
-            <div class="signature">
-                <span class="sign-name">Santiago López</span>
-                <svg viewBox="0 0 260 30" aria-hidden="true"><path data-draw d="M6 22 C 60 4, 150 30, 254 6"></path></svg>
+    <footer class="pie-pagina">
+        <div class="container-xl pie-cuadricula">
+            <div class="firma">
+                <span class="nombre-firma">Santiago López</span>
+                <svg viewBox="0 0 260 30" aria-hidden="true"><path data-trazar d="M6 22 C 60 4, 150 30, 254 6"></path></svg>
             </div>
-            <ul class="social">
-                <li><a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="devicon-github-original"></i></a></li>
-                <li><a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="devicon-linkedin-plain"></i></a></li>
+            <p class="mensaje-footer m-0">Made with ❤️ and clean code by <strong>Santiago Steven López Sanabria</strong></p>
+            <ul class="redes-sociales">
+                <li><a href="https://github.com/SantiagoLopez630" target="_blank" rel="noopener" aria-label="GitHub"><i class="devicon-github-original"></i></a></li>
+                <li><a href="https://www.linkedin.com/in/santiago-steven-lopez-sanabria-software-developer" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="devicon-linkedin-plain"></i></a></li>
             </ul>
-            <p class="copy">© 2026 Santiago López</p>
         </div>
     </footer>
 
