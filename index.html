@@ -1,272 +1,192 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Santiago Lopez - Portfolio Comic Edition</title>
-  
-  <!-- CDN Bootstrap 5 -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  
-  <!-- Estilos propios -->
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Santiago López | The Amazing Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Barlow+Condensed:wght@500;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+    <div class="page-wipe" data-page-wipe aria-hidden="true"></div>
 
-  <!-- NAVEGACIÓN -->
-  <header class="encabezado sticky-top bg-dark text-white py-3">
-    <div class="container d-flex justify-content-between align-items-center">
-      <div class="logo font-weight-bold">
-        <span>🕷️ LOGO</span>
-      </div>
-      <nav class="d-none d-md-flex gap-4">
-        <a href="#inicio" class="text-white text-decoration-none">Inicio</a>
-        <a href="#historia" class="text-white text-decoration-none">Historia</a>
-        <a href="#proyectos" class="text-white text-decoration-none">Proyectos</a>
-      </nav>
-      <button class="btn btn-warning fw-bold text-uppercase">teto 1</button>
-    </div>
-  </header>
-
-  <main>
-    <!-- SECCIÓN 1: HERO -->
-    <section id="inicio" class="seccion-hero py-5 text-white position-relative">
-      <div class="container">
-        <div class="row align-items-center">
-          <!-- Información Principal -->
-          <div class="col-lg-7">
-            <span class="badge bg-light text-dark mb-2">EDICIÓN #1</span>
-            <h1 class="titulo-principal display-3 font-weight-bold">THE AMAZING DEVELOPER</h1>
-            <p class="subtitulo border p-3 rounded bg-dark bg-opacity-50">
-              DESDE LÍNEAS DE CÓDIGO Y CONCEPTOS HASTA EL PRODUCTO FINAL.
-            </p>
-            <div class="tarjeta-autor p-3 mt-4 text-white">
-              <h4 class="m-0">SANTIAGO LOPEZ</h4>
-              <small>Desarrollador Full Stack</small>
+    <nav class="navbar navbar-expand-md fixed-top site-nav">
+        <div class="container-xl">
+            <a class="navbar-brand" href="#top" data-go="home" data-anchor="top" aria-label="Inicio">
+                <span class="brand-mark">SL</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="menu">
+                <ul class="navbar-nav align-items-md-center gap-md-4 pt-3 pt-md-0">
+                    <li class="nav-item"><a class="nav-link" href="#origin" data-go="home" data-anchor="origin">Origin</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#missions" data-go="home" data-anchor="missions">Missions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#powers" data-go="home" data-anchor="powers">Powers</a></li>
+                    <li class="nav-item"><a class="btn btn-comic btn-yellow" href="#contact" data-go="home" data-anchor="contact">Signal me!</a></li>
+                </ul>
             </div>
-          </div>
-          
-          <!-- Elemento visual / Cómic -->
-          <div class="col-lg-5 text-center mt-4 mt-lg-0">
-            <div class="bocadillo-code mx-auto mb-3">
-              <span class="badge-comic">CODE!</span>
-            </div>
-            <!-- Aquí iría la ilustración de Spider-Man -->
-            <div class="placeholder-imagen border border-light py-5">
-              <span>[ Ilustración de Hero ]</span>
-            </div>
-          </div>
         </div>
-      </div>
-    </section>
+    </nav>
 
-    <!-- SECCIÓN 2: ACERCA DE / HISTORIA -->
-    <section id="historia" class="seccion-historia py-5 bg-light text-dark">
-      <div class="container">
-        <h2 class="subtitulo-seccion text-uppercase mb-4">Picado por el bicho del código</h2>
-        
-        <div class="row g-4">
-          <!-- Tarjeta Foto + Cita -->
-          <div class="col-md-5">
-            <div class="card p-3 border-2 border-dark h-100">
-              <div class="bocadillo-cita p-2 mb-3 bg-light border">
-                <p class="mb-0 fs-6">"UN GRAN CÓDIGO CONLLEVA UNA GRAN RESPONSABILIDAD."</p>
-              </div>
-              <div class="text-center mt-auto">
-                <img src="https://via.placeholder.com/150" alt="Santiago Lopez" class="rounded-circle img-fluid border border-dark">
-              </div>
-            </div>
-          </div>
+    <main>
+        <div data-view="home">
+            <section id="top" class="hero halftone">
+                <div class="container-xl hero-grid">
+                    <div class="hero-copy">
+                        <span class="tag-sticker">Issue #1</span>
+                        <h1 class="hero-title">
+                            <span class="line">The amazing</span>
+                            <span class="line outlined">Developer</span>
+                        </h1>
+                        <p class="hero-lead">Front-end developer who turns Figma panels into fast, responsive interfaces with a little extra spider sense.</p>
+                        <div class="name-card">
+                            <span class="name-card__tag">Hero ID</span>
+                            <div>
+                                <strong>Santiago Lopez</strong>
+                                <small>Frontend · Design · Problem solver</small>
+                            </div>
+                        </div>
+                    </div>
 
-          <!-- Detalles Bio y Métricas -->
-          <div class="col-md-7">
-            <div class="card p-4 border-2 border-dark h-100 justify-content-between">
-              <p>
-                Soy desarrollador Full Stack apasionado por construir productos web modernos, escalables y eficientes. 
-              </p>
-              
-              <!-- Estadísticas rápidas -->
-              <div class="row text-center mt-3 g-2">
-                <div class="col-4">
-                  <div class="border p-2">
-                    <h3 class="m-0">02+</h3>
-                    <small>Años Exp.</small>
-                  </div>
-                </div>
-                <div class="col-4">
-                  <div class="border p-2">
-                    <h3 class="m-0">15+</h3>
-                    <small>Proyectos</small>
-                  </div>
-                </div>
-                <div class="col-4">
-                  <div class="border p-2">
-                    <h3 class="m-0">∞</h3>
-                    <small>Tazas de Café</small>
-                  </div>
-                </div>
-              </div>
+                    <div class="burst-wrap">
+                        <div class="burst-ring">
+                            <svg class="burst" viewBox="-100 -100 200 200" aria-hidden="true"><polygon data-burst></polygon></svg>
+                            <span class="burst-text">Code!</span>
+                        </div>
+                    </div>
 
-            </div>
-          </div>
+                    <div class="hero-figure">
+                        <div class="issue-box">
+                            <strong>Issue #1</strong>
+                            <span>Front-end edition</span>
+                        </div>
+                        <img class="hero-hero" src="assets/spiderman.png" alt="Ilustración de Spider-Man">
+                    </div>
+                </div>
+            </section>
+
+            <section id="origin" class="section about halftone">
+                <div class="container-xl">
+                    <h2 class="display-title" data-reveal="pop">Bitten by the code bug.</h2>
+                    <div class="row g-4 mt-2 align-items-stretch">
+                        <div class="col-lg-5">
+                            <div class="panel photo-panel">
+                                <p class="bubble">"With great code comes great responsibility."</p>
+                                <img class="portrait" src="assets/santiago.jpg" alt="Retrato de Santiago López">
+                            </div>
+                        </div>
+                        <div class="col-lg-7">
+                            <div class="panel story-panel">
+                                <div class="row g-4">
+                                    <div class="col-md-6">
+                                        <p><b>Like any hero,</b> my story started with a spark. A first line of HTML, a broken layout and the stubborn need to understand why.</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <p>Today I build clean, accessible interfaces, care about the details nobody notices and enjoy turning complex problems into simple products.</p>
+                                    </div>
+                                </div>
+                                <dl class="row g-0 text-center stat-strip">
+                                    <div class="col-4"><dt><span data-count="2">0</span>+</dt><dd>Years of experience</dd></div>
+                                    <div class="col-4"><dt><span data-count="15">0</span>+</dt><dd>Projects shipped</dd></div>
+                                    <div class="col-4"><dt>∞</dt><dd>Curiosity</dd></div>
+                                </dl>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="missions" class="section missions halftone">
+                <div class="container-xl">
+                    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5">
+                        <h2 class="display-title" data-reveal="pop">Selected missions</h2>
+                        <p class="section-note">Every mission is a project. Open one to see the full story.</p>
+                    </div>
+                    <div class="row g-4" data-projects></div>
+                </div>
+            </section>
+
+            <section id="powers" class="section stats halftone">
+                <div class="container-xl">
+                    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5">
+                        <h2 class="display-title" data-reveal="pop">Hero stats</h2>
+                        <p class="section-note">Skills and the gear I use to build what comes next.</p>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-lg-7">
+                            <div class="panel">
+                                <h3 class="panel-bar">Power levels</h3>
+                                <div class="power-list" data-powers></div>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="panel belt">
+                                <h3 class="belt-title">Utility belt</h3>
+                                <ul class="belt-grid" data-belt></ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="section contact halftone">
+                <div class="container-xl">
+                    <span class="to-be-continued">To be continued...</span>
+                    <div class="row g-5 align-items-center">
+                        <div class="col-lg-6">
+                            <h2 class="display-title outlined">Let's make the next issue legendary.</h2>
+                            <p class="contact-lead">Have a project, an idea or a job offer? Send the signal and I will answer within a day.</p>
+                            <a class="btn btn-comic btn-yellow btn-lg" href="mailto:hola@santiagolopez.dev">Write an email</a>
+                        </div>
+                        <div class="col-lg-6">
+                            <form class="panel contact-form" novalidate data-form>
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Your name</label>
+                                    <input id="name" name="name" type="text" class="form-control" required>
+                                    <div class="invalid-feedback">Tell me who is calling.</div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Your email</label>
+                                    <input id="email" name="email" type="email" class="form-control" required>
+                                    <div class="invalid-feedback">Enter a valid email.</div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Your message</label>
+                                    <textarea id="message" name="message" rows="4" class="form-control" required></textarea>
+                                    <div class="invalid-feedback">Write a short message.</div>
+                                </div>
+                                <button type="submit" class="btn btn-comic btn-yellow w-100">Send signal</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
         </div>
-      </div>
-    </section>
 
-    <!-- SECCIÓN 3: PROYECTOS / MISIONES SELECCIONADAS -->
-    <section id="proyectos" class="seccion-proyectos py-5 text-white">
-      <div class="container">
-        <h2 class="subtitulo-seccion text-uppercase mb-4">Misiones Seleccionadas</h2>
+        <section class="project-view halftone" data-view="project" hidden></section>
+    </main>
 
-        <div class="row g-4">
-          <!-- Tarjeta Proyecto 1 -->
-          <div class="col-md-4">
-            <div class="card card-proyecto h-100 border-2 border-dark text-dark">
-              <div class="header-tarjeta p-2 bg-danger text-white border-bottom border-dark">
-                <span class="fw-bold">NIVEL 1</span>
-              </div>
-              <div class="card-body">
-                <h3 class="h5 card-title fw-bold">Ejemplo 1</h3>
-                <p class="card-text text-muted">Descripción breve del proyecto web o aplicación móvil.</p>
-                <div class="etiquetas d-flex gap-2 mb-3">
-                  <span class="badge bg-secondary">JS</span>
-                  <span class="badge bg-secondary">Bootstrap</span>
-                </div>
-                <a href="#" class="btn btn-dark w-100 fw-bold">Ver más →</a>
-              </div>
+    <footer class="site-footer">
+        <div class="container-xl footer-grid">
+            <div class="signature">
+                <span class="sign-name">Santiago López</span>
+                <svg viewBox="0 0 260 30" aria-hidden="true"><path data-draw d="M6 22 C 60 4, 150 30, 254 6"></path></svg>
             </div>
-          </div>
-
-          <!-- Tarjeta Proyecto 2 -->
-          <div class="col-md-4">
-            <div class="card card-proyecto h-100 border-2 border-dark text-dark">
-              <div class="header-tarjeta p-2 bg-primary text-white border-bottom border-dark">
-                <span class="fw-bold">NIVEL 2</span>
-              </div>
-              <div class="card-body">
-                <h3 class="h5 card-title fw-bold">Ejemplo 2</h3>
-                <p class="card-text text-muted">Descripción breve del proyecto enfocado en backend o fullstack.</p>
-                <div class="etiquetas d-flex gap-2 mb-3">
-                  <span class="badge bg-secondary">React</span>
-                  <span class="badge bg-secondary">Node</span>
-                </div>
-                <a href="#" class="btn btn-dark w-100 fw-bold">Ver más →</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Tarjeta Proyecto 3 -->
-          <div class="col-md-4">
-            <div class="card card-proyecto h-100 border-2 border-dark text-dark">
-              <div class="header-tarjeta p-2 bg-warning text-dark border-bottom border-dark">
-                <span class="fw-bold">NIVEL 3</span>
-              </div>
-              <div class="card-body">
-                <h3 class="h5 card-title fw-bold">Ejemplo 3</h3>
-                <p class="card-text text-muted">Descripción de otra aplicación destacada del portafolio.</p>
-                <div class="etiquetas d-flex gap-2 mb-3">
-                  <span class="badge bg-secondary">Java</span>
-                  <span class="badge bg-secondary">Spring</span>
-                </div>
-                <a href="#" class="btn btn-dark w-100 fw-bold">Ver más →</a>
-              </div>
-            </div>
-          </div>
+            <ul class="social">
+                <li><a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="devicon-github-original"></i></a></li>
+                <li><a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="devicon-linkedin-plain"></i></a></li>
+            </ul>
+            <p class="copy">© 2026 Santiago López</p>
         </div>
-      </div>
-    </section>
+    </footer>
 
-    <!-- SECCIÓN 4: HABILIDADES Y ESTADÍSTICAS (HERO STATS) -->
-    <section class="seccion-stats py-5 bg-warning text-dark">
-      <div class="container">
-        <h2 class="subtitulo-seccion text-uppercase mb-4">Estadísticas de Héroe</h2>
-
-        <div class="row g-4">
-          <!-- Barras de Nivel de Poder -->
-          <div class="col-md-7">
-            <div class="card p-4 border-2 border-dark">
-              <h3 class="h5 fw-bold mb-3">Niveles de Poder</h3>
-
-              <div class="mb-3">
-                <label class="fw-bold">Frontend (HTML, CSS, JS)</label>
-                <div class="progress border border-dark" style="height: 20px;">
-                  <div class="progress-bar bg-danger" style="width: 90%;">90%</div>
-                </div>
-              </div>
-
-              <div class="mb-3">
-                <label class="fw-bold">Backend (Java, Spring)</label>
-                <div class="progress border border-dark" style="height: 20px;">
-                  <div class="progress-bar bg-danger" style="width: 85%;">85%</div>
-                </div>
-              </div>
-
-              <div class="mb-3">
-                <label class="fw-bold">Bases de Datos</label>
-                <div class="progress border border-dark" style="height: 20px;">
-                  <div class="progress-bar bg-danger" style="width: 75%;">75%</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Cinturón de Herramientas -->
-          <div class="col-md-5">
-            <div class="card p-4 border-2 border-dark text-white bg-dark">
-              <h3 class="h5 fw-bold text-warning mb-3">Cinturón de Herramientas</h3>
-              <div class="row g-2 text-center">
-                <div class="col-6"><div class="p-2 border border-secondary rounded">JS / TS</div></div>
-                <div class="col-6"><div class="p-2 border border-secondary rounded">React / Next</div></div>
-                <div class="col-6"><div class="p-2 border border-secondary rounded">Java</div></div>
-                <div class="col-6"><div class="p-2 border border-secondary rounded">Git / GitHub</div></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECCIÓN 5: CONTACTO -->
-    <section class="seccion-contacto py-5 bg-danger text-white">
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-lg-6 mb-4 mb-lg-0">
-            <span class="badge bg-dark mb-2">CONTINUARÁ...</span>
-            <h2 class="display-5 font-weight-bold">aca iria el contactanos</h2>
-            <p>¿Tienes un proyecto en mente o quieres colaborar? Escríbeme un mensaje.</p>
-          </div>
-
-          <!-- Formulario -->
-          <div class="col-lg-6">
-            <form class="card p-4 border-2 border-dark text-dark">
-              <div class="mb-3">
-                <label for="nombre" class="form-label fw-bold">Tu Nombre</label>
-                <input type="text" class="form-control border-dark" id="nombre" required>
-              </div>
-              <div class="mb-3">
-                <label for="email" class="form-label fw-bold">Tu Correo</label>
-                <input type="email" class="form-control border-dark" id="email" required>
-              </div>
-              <div class="mb-3">
-                <label for="mensaje" class="form-label fw-bold">Mensaje</label>
-                <textarea class="form-control border-dark" id="mensaje" rows="3" required></textarea>
-              </div>
-              <button type="submit" class="btn btn-warning fw-bold border-dark w-100">Enviar Mensaje</button>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- PIE DE PÁGINA -->
-  <footer class="bg-dark text-white text-center py-3 border-top border-secondary">
-    <div class="container">
-      <small>© 2026 Santiago Lopez. Todos los derechos reservados.</small>
-    </div>
-  </footer>
-
-  <!-- JS Bootstrap -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>
